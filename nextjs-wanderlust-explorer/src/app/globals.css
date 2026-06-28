@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f2f5f8;
+  --bg-panel: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --brand: #0284c7;
+  --brand-strong: #0369a1;
+  --line: #dbe4ee;
+}
+
+@theme inline {
+  --color-background: var(--bg-page);
+  --color-foreground: var(--text-main);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+body {
+  background:
+    radial-gradient(circle at 100% -10%, #c9e9ff 0%, transparent 40%),
+    radial-gradient(circle at 0% 20%, #dbf4ff 0%, transparent 35%),
+    var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-sans), sans-serif;
+}
+
+.app-body {
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.hero-shell {
+  min-height: 460px;
+}
+
+.hero-slide {
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(180deg, rgba(2, 8, 23, 0.2) 0%, rgba(2, 8, 23, 0.64) 100%),
+    linear-gradient(120deg, rgba(2, 132, 199, 0.15) 0%, transparent 60%);
+}
